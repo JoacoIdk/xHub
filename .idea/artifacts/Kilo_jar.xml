@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="Kilo:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/Kilo_jar</output-path>
+    <root id="archive" name="Kilo.jar">
+      <element id="module-output" name="Kilo" />
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,6 @@
+name: Kilo
+version: '1.0'
+main: me.zephi.kilo.KiloLoader
+authors: [ Zephi, VetrusGG ]
+api-version: 1.13
+depend: [ Whiskey ]
